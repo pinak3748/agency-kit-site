@@ -15,7 +15,7 @@ export const siteConfig = {
     "AI consulting",
     "machine learning engineering",
     "LLM development",
-    "AI strategy"
+    "AI strategy",
   ],
   authors: [
     {
@@ -62,14 +62,13 @@ export const siteConfig = {
     creator: "@centurionstudio",
   },
   verification: {
-    google: "your-google-verification-code", 
+    google: "your-google-verification-code",
   },
   alternates: {
     canonical: "https://centurionstudio.example",
   },
   category: "technology",
 };
-
 
 export const pageMetadata = {
   home: {
@@ -83,7 +82,7 @@ export const pageMetadata = {
       "AI innovation",
       "technology transformation",
       "business AI",
-      "AI strategy"
+      "AI strategy",
     ],
     openGraph: {
       title: "Centurion - AI & Automation Consulting Studio",
@@ -113,7 +112,7 @@ export const pageMetadata = {
       "machine learning",
       "company culture",
       "team expertise",
-      "AI company story"
+      "AI company story",
     ],
     openGraph: {
       title: "About Centurion - AI & Automation Consulting Studio",
@@ -133,32 +132,30 @@ export const pageMetadata = {
     structuredData: {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Centurion",
-      "description":
+      name: "Centurion",
+      description:
         "Centurion helps teams deliver practical automation outcomes through Power Platform, M365 Copilot adoption, and AI engineering.",
-      "url": "https://centurionstudio.example",
-      "logo": "https://centurionstudio.example/centurion-logo.svg",
-      "foundingDate": "2022",
-      "numberOfEmployees": "10-50",
-      "address": {
+      url: "https://centurionstudio.example",
+      logo: "https://centurionstudio.example/centurion-logo.svg",
+      foundingDate: "2022",
+      numberOfEmployees: "10-50",
+      address: {
         "@type": "PostalAddress",
-        "addressCountry": "US"
+        addressCountry: "US",
       },
-      "sameAs": [
-        "https://linkedin.com/company/centurionstudio",
-        "https://x.com/centurionstudio"
-      ],
-      "knowsAbout": [
+      sameAs: ["https://linkedin.com/company/centurionstudio", "https://x.com/centurionstudio"],
+      knowsAbout: [
         "Artificial Intelligence",
         "Machine Learning",
         "AI Solutions",
-        "Technology Innovation"
-      ]
-    }
+        "Technology Innovation",
+      ],
+    },
   },
   blog: {
     title: "AI Insights & Research - Centurion Blog",
-    description: "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
+    description:
+      "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
     keywords: [
       "AI blog",
       "artificial intelligence insights",
@@ -167,17 +164,19 @@ export const pageMetadata = {
       "technology insights",
       "AI articles",
       "ML engineering",
-      "LLM development"
+      "LLM development",
     ],
     openGraph: {
       title: "AI Insights & Research - Centurion Blog",
-      description: "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
+      description:
+        "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
       url: "https://centurionstudio.example/blog",
       type: "website",
     },
     twitter: {
       title: "AI Insights & Research - Centurion Blog",
-      description: "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
+      description:
+        "Stay updated with the latest trends, research, and insights in artificial intelligence, machine learning, and emerging technologies that are shaping the future of business.",
     },
     alternates: {
       canonical: "https://centurionstudio.example/blog",
@@ -190,7 +189,7 @@ export function generatePageMetadata(
   customMetadata?: Partial<Metadata>
 ): Metadata {
   const baseMetadata = pageMetadata[page];
-  
+
   return {
     title: baseMetadata.title,
     description: baseMetadata.description,
@@ -210,7 +209,6 @@ export function generatePageMetadata(
   };
 }
 
-
 export function generateBlogPostMetadata(
   title: string,
   description: string,
@@ -228,7 +226,7 @@ export function generateBlogPostMetadata(
       ...siteConfig.keywords,
       "AI blog post",
       "artificial intelligence article",
-      "machine learning insights"
+      "machine learning insights",
     ],
     openGraph: {
       ...siteConfig.openGraph,
@@ -258,7 +256,6 @@ export function generateBlogPostMetadata(
     robots: siteConfig.robots,
   };
 }
-
 
 export function generateBlogPostStructuredData(
   title: string,
@@ -293,7 +290,6 @@ export function generateBlogPostStructuredData(
     },
   };
 }
-
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteConfig.url),

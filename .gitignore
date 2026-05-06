@@ -6,3 +6,12 @@ node_modules
 .env.prod
 
 tsconfig.tsbuildinfo
+
+# Test coverage output (Vitest v8 reporter)
+coverage/
+
+# Playwright MCP cache
+.playwright-mcp/
+
+# Local dev server output
+dev-server.log
